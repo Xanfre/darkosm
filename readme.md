@@ -7,6 +7,9 @@ supported. The ANSI C implementation can be found in `csrc` and the ISO C++98
 implementation can be found in `cppsrc`. Both implementations are independent of
 each other and employ a common API.
 
+This project was written, and will continue to be maintained, without the use of
+LLMs or any form of generative AI for any purpose.
+
 ### libosm
 
 libOSM consists of only the `api.h` header in combination with the service
